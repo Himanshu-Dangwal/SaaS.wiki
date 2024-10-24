@@ -1,18 +1,20 @@
 # Project Wiki
 
 ## App
-[Deployed Application](https://saas-439606.uc.r.appspot.com)  
+[Deployed Application]  
 The application is live and ready for you to try! You can upload images to analyze them using the Google Cloud Vision API.
 
 ## Demonstration
+
 ### Screenshots
 #### Before Analysis
-![Before Analysis Screenshot](https://drive.google.com/file/d/1oPB4lM2kXYVvf7DOzx2aDld6VRrQRxy3/view?usp=sharing)
+<img width="1440" alt="Screenshot 2024-10-24 at 12 44 09 AM" src="https://github.com/user-attachments/assets/50f9b46a-aabf-4a84-a08d-847c7a533add">
+
+#### Uploading an image
+<img width="1440" alt="Screenshot 2024-10-24 at 12 44 31 AM" src="https://github.com/user-attachments/assets/3b1ae605-6332-44fe-b044-1121849efe71">
 
 #### After Analysis
-![After Analysis Screenshot](link-to-your-after-screenshot.png)
-
-*Note: Replace the links with actual URLs to your screenshots.*
+<img width="1440" alt="Screenshot 2024-10-24 at 12 44 39 AM" src="https://github.com/user-attachments/assets/bab26b8a-193a-4653-8e71-1ea7ab6ee1e2">
 
 ## Explanation
 This application is built using **Node.js** and **Express**, and it integrates the **Google Cloud Vision API** for image analysis. Here’s a breakdown of how the code works:
