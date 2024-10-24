@@ -7,7 +7,7 @@ The application is live and ready for you to try! You can upload images to analy
 ## Demonstration
 ### Screenshots
 #### Before Analysis
-![Before Analysis Screenshot](link-to-your-before-screenshot.png)
+![Before Analysis Screenshot](https://drive.google.com/file/d/1oPB4lM2kXYVvf7DOzx2aDld6VRrQRxy3/view?usp=sharing)
 
 #### After Analysis
 ![After Analysis Screenshot](link-to-your-after-screenshot.png)
